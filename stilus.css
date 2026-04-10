@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+}
+main {
+  max-width: 1200px;
+  margin: auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-areas:
+    "h h"
+    "as ar"
+    "f f";
+}
+header {
+  grid-area: h;
+}
+nav {
+  grid-area: n;
+}
+aside {
+  grid-area: as;
+}
+article {
+  grid-area: ar;
+  padding: 15px;
+}
+footer {
+  grid-area: f;
+}
+nav ul {
+  display: grid;
+  grid-template-columns: 150px 150px;
+  gap: 10px;
+  list-style-type: none;
+  background-color: brown;
+  padding: 0;
+}
+.kep {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+}
+.kep img {
+  width: 100%;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+.kep p {
+  padding: 15px;
+}
+p {
+  text-align: justify;
+  font-weight: bold;
+}
+
+nav a {
+    color: whitesmoke;
+    text-decoration: none;
+}
+nav li:hover {
+    color: orange ;
+    background-color: crimson ;
+}
+nav li:hover a {
+    color: orange ;
+}
+
+nav li {
+    background-color: blueviolet;
+    text-align: center;
+    padding: 15px;
+}
+
+.aside h3 {
+    font-style: italic;
+}
+article h1 {
+    letter-spacing: 2pt;    
+}
+
+/* 
+
+
+valid oldal, valid css
+
+A második oldalon a táblázat bootstrappel legyen fomázva. Figyelj arra, hoyg csak a tabalazat.html oldalra kell satolni a bootstrapet és saját css-ed a bootstrap css UTÁN legyen.  */
+
+@media only screen and (max-width: 800px) {
+  main {
+    font-size: calc(12px + 2vw);
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "h"
+      "ar"
+      "as"
+      "f";
+  }
+  nav ul {
+    grid-template-columns: 1fr;
+  }
+}
